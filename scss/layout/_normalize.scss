@@ -1,0 +1,99 @@
+@use "./variables";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  overflow-x: hidden;
+}
+
+body {
+  font-family: variables.$font-main;
+  color: variables.$color-text;
+  background: variables.$color-bg;
+}
+
+a {
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+button,
+input {
+  border: none;
+  outline: none;
+  font-family: inherit;
+}
+
+.container {
+  width: 100%;
+  max-width: 1286px;
+  margin: 0 auto;
+  padding: 0 28px;
+}
+
+.section_head {
+  text-align: center;
+  margin-bottom: 40px;
+
+  h2 {
+    font-size: 40px;
+    line-height: 1.2;
+    font-weight: 700;
+    color: variables.$color-title;
+    margin-bottom: 8px;
+  }
+
+  p {
+    font-size: 20px;
+    line-height: 1.5;
+    color: variables.$color-muted;
+  }
+}
+
+.btn {
+  width: 222px;
+  height: 74px;
+  background: variables.$color-primary;
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  font-weight: 700;
+  transition: variables.$transition;
+
+  &:hover {
+    background: variables.$color-primary-dark;
+  }
+}
+
+.outline_btn {
+  width: 245px;
+  height: 48px;
+  border: 1px solid variables.$color-primary;
+  color: variables.$color-primary;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  font-weight: 600;
+  transition: variables.$transition;
+
+  &:hover {
+    background: variables.$color-primary;
+    color: #ffffff;
+  }
+}

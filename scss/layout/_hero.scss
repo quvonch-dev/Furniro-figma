@@ -1,0 +1,51 @@
+@use "./variables";
+
+.hero {
+  min-height: 716px;
+  background: url("../image/hero.jpg") no-repeat center / cover;
+  display: flex;
+  width: 100%;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero_wrapper {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 60px 28px;
+}
+
+.hero_card {
+  width: 100%;
+  max-width: 643px;
+  background: variables.$color-hero-card;
+  border-radius: 10px;
+  padding: 62px 43px 37px 39px;
+
+  h1 {
+    font-size: 52px;
+    line-height: 65px;
+    font-weight: 700;
+    color: variables.$color-primary;
+    margin-bottom: 17px;
+  }
+
+  p {
+    max-width: 546px;
+    font-size: 18px;
+    line-height: 24px;
+    font-weight: 500;
+    color: #333333;
+    margin-bottom: 46px;
+  }
+}
+
+.hero_badge {
+  display: inline-block;
+  margin-bottom: 4px;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  color: #333333;
+}

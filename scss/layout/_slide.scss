@@ -1,0 +1,96 @@
+@use "./variables";
+
+.inspiration {
+  background: variables.$color-soft;
+  padding: 44px 0;
+}
+
+.inspiration_wrapper {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  align-items: center;
+  gap: 42px;
+}
+
+.inspiration_content {
+  h2 {
+    font-size: 40px;
+    line-height: 1.2;
+    font-weight: 700;
+    color: variables.$color-title;
+    max-width: 420px;
+    margin-bottom: 7px;
+  }
+
+  p {
+    font-size: 16px;
+    line-height: 1.5;
+    color: variables.$color-muted-2;
+    max-width: 368px;
+    margin-bottom: 25px;
+  }
+}
+
+.inspiration_cards {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr;
+  gap: 24px;
+  align-items: stretch;
+}
+
+.insp_big,
+.insp_small {
+  position: relative;
+  overflow: hidden;
+
+  img {
+    width: 100%;
+    height: 486px;
+    object-fit: cover;
+  }
+}
+
+.insp_overlay {
+  position: absolute;
+  left: 24px;
+  bottom: 24px;
+  background: rgba(255, 255, 255, 0.75);
+  padding: 24px;
+  min-width: 217px;
+
+  span {
+    display: block;
+    font-size: 16px;
+    color: variables.$color-muted-2;
+    margin-bottom: 8px;
+  }
+
+  h3 {
+    font-size: 28px;
+    font-weight: 600;
+    color: variables.$color-title;
+  }
+}
+
+.gallery {
+  padding: 60px 0 50px;
+}
+
+.gallery_head {
+  text-align: center;
+  margin-bottom: 35px;
+
+  span {
+    display: inline-block;
+    font-size: 20px;
+    font-weight: 600;
+    color: variables.$color-muted-2;
+    margin-bottom: 8px;
+  }
+
+  h2 {
+    font-size: 40px;
+    font-weight: 700;
+    color: variables.$color-title;
+  }
+}
